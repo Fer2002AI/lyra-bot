@@ -5,7 +5,7 @@ Asistente personal de Fernando con Framework Lyra integrado.
 
 import os
 import logging
-from telegram import Updateh
+from telegram import Update
 from telegram.ext import (
     ApplicationBuilder,
     ContextTypes,
