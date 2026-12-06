@@ -5,7 +5,7 @@ Asistente personal de Fernando con Framework Lyra integrado.
 
 import os
 import logging
-from telegram import Update
+from telegram import Updateh
 from telegram.ext import (
     ApplicationBuilder,
     ContextTypes,
@@ -109,7 +109,7 @@ async def handle_message(update, context):
     add_to_history(user_id, "user", text)
     try:
         response = client.messages.create(
-            model="claude-sonnet-4-5",
+            model="claude-sonnet-4-6",
             max_tokens=2048,
             system=SYSTEM_PROMPT,
             messages=get_history(user_id),
